@@ -1,4 +1,4 @@
-import '../globals.css'
+import './globals.css'
 import { Toaster } from '@/components/ui/toaster'
 
 export const metadata = {
