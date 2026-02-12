@@ -15,17 +15,17 @@ export default function Home() {
           backgroundImage: 'url(https://customer-assets.emergentagent.com/job_service-hub-408/artifacts/rnvzw3wo_hf_20260212_185112_ce69c848-15ea-4439-90a6-208131b0a3a7.png)',
         }}
       >
-        {/* Koyu overlay */}
-        <div className="absolute inset-0 bg-black/60"></div>
+        {/* Hafif koyu overlay - arkadaki fotoğraf görünsün */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/40"></div>
       </div>
 
       {/* İçerik */}
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center space-y-8 max-w-4xl mx-auto">
-          <h1 className="text-6xl md:text-8xl font-bold text-white leading-tight drop-shadow-2xl">
+          <h1 className="text-6xl md:text-8xl font-bold text-white/90 leading-tight drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
             Dijital Hizmet Paketleri
           </h1>
-          <p className="text-xl md:text-2xl text-white font-semibold drop-shadow-lg">
+          <p className="text-xl md:text-2xl text-white/85 font-semibold drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
             DAVUTSTAR
           </p>
           <Button
