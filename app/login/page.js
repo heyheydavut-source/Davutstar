@@ -65,7 +65,7 @@ export default function LoginPage() {
         description: 'Giriş yapılıyor...',
       })
 
-      router.push('/app/packages')
+      router.push('/packages')
       router.refresh()
     } catch (error) {
       toast({
