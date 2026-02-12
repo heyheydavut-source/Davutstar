@@ -87,8 +87,11 @@ export default function LoginPage() {
         description: 'Giriş yapılıyor...',
       })
 
-      router.push('/packages')
-      router.refresh()
+      // Biraz bekle ki middleware session'ı algılasın
+      await new Promise(resolve => setTimeout(resolve, 1000))
+
+      // Hard redirect yap (middleware refresh için)
+      window.location.href = '/packages'
     } catch (error) {
       toast({
         title: 'Hata',
