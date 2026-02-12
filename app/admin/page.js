@@ -69,7 +69,7 @@ export default function AdminPage() {
         .single()
 
       if (!profile || !profile.is_admin) {
-        router.push('/app/packages')
+        router.push('/packages')
         return
       }
 
@@ -80,7 +80,7 @@ export default function AdminPage() {
         description: 'Yetkiniz yok.',
         variant: 'destructive',
       })
-      router.push('/app/packages')
+      router.push('/packages')
     } finally {
       setLoading(false)
     }

@@ -44,7 +44,7 @@ export default function NewOrderPage() {
         description: 'Paket bilgisi yüklenirken hata oluştu.',
         variant: 'destructive',
       })
-      router.push('/app/packages')
+      router.push('/packages')
     }
   }
 

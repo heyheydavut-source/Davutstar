@@ -98,7 +98,7 @@ export default function OrdersPage() {
         <Card>
           <CardContent className="py-12 text-center">
             <p className="text-slate-600 mb-4">Henüz siparişiniz bulunmuyor.</p>
-            <Button onClick={() => router.push('/app/packages')}>
+            <Button onClick={() => router.push('/packages')}>
               Paketleri İncele
             </Button>
           </CardContent>

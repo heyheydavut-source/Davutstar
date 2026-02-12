@@ -82,7 +82,7 @@ export default function OrderDetailPage() {
         description: 'Sipariş bulunamadı.',
         variant: 'destructive',
       })
-      router.push('/app/orders')
+      router.push('/orders')
     } finally {
       setLoading(false)
     }
