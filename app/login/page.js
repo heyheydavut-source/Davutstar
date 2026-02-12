@@ -35,7 +35,7 @@ export default function LoginPage() {
         description: 'Yönlendiriliyorsunuz...',
       })
 
-      router.push('/app/packages')
+      router.push('/packages')
       router.refresh()
     } catch (error) {
       toast({
