@@ -25,7 +25,7 @@ export default function AppLayout({ children }) {
               <div className="hidden md:flex space-x-4">
                 <Button
                   variant="ghost"
-                  onClick={() => router.push('/app/packages')}
+                  onClick={() => router.push('/packages')}
                   className="flex items-center gap-2"
                 >
                   <Package className="h-4 w-4" />
@@ -33,7 +33,7 @@ export default function AppLayout({ children }) {
                 </Button>
                 <Button
                   variant="ghost"
-                  onClick={() => router.push('/app/orders')}
+                  onClick={() => router.push('/orders')}
                   className="flex items-center gap-2"
                 >
                   <ShoppingCart className="h-4 w-4" />
