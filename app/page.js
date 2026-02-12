@@ -1,45 +1,30 @@
 'use client'
 
-import { useEffect } from "react";
+import { useRouter } from 'next/navigation'
+import { Button } from '@/components/ui/button'
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await fetch('/api/');
-      const data = await response.json();
-      console.log(data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
+export default function Home() {
+  const router = useRouter()
 
   return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" alt="Emergent" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+      <div className="container mx-auto px-4 h-screen flex flex-col items-center justify-center">
+        <div className="text-center space-y-6 max-w-4xl">
+          <h1 className="text-6xl md:text-8xl font-bold text-white mb-4">
+            Dijital Hizmet Paketleri
+          </h1>
+          <p className="text-xl md:text-2xl text-slate-300 mb-8">
+            Profesyonel çözümler, uygun fiyatlar
+          </p>
+          <Button
+            onClick={() => router.push('/login')}
+            size="lg"
+            className="text-lg px-8 py-6 bg-blue-600 hover:bg-blue-700 text-white"
+          >
+            Giriş Yap
+          </Button>
+        </div>
+      </div>
     </div>
-  );
-};
-
-function App() {
-  return (
-    <div className="App">
-      <Home />
-    </div>
-  );
+  )
 }
-
-export default App;
