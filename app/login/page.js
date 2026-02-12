@@ -35,15 +35,17 @@ export default function LoginPage() {
         description: 'Yönlendiriliyorsunuz...',
       })
 
-      router.push('/packages')
-      router.refresh()
+      // Biraz bekle ki middleware session'ı algılasın
+      await new Promise(resolve => setTimeout(resolve, 1000))
+
+      // Hard redirect yap (middleware refresh için)
+      window.location.href = '/packages'
     } catch (error) {
       toast({
         title: 'Hata',
         description: error.message,
         variant: 'destructive',
       })
-    } finally {
       setLoading(false)
     }
   }
