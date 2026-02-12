@@ -60,6 +60,26 @@ export default function LoginPage() {
 
       if (error) throw error
 
+      // Eğer kullanıcı zaten varsa
+      if (data?.user?.identities?.length === 0) {
+        toast({
+          title: 'Bu e-posta zaten kayıtlı!',
+          description: 'Lütfen giriş yapın veya farklı bir e-posta kullanın.',
+          variant: 'destructive',
+        })
+        return
+      }
+
+      // E-posta onayı gerekliyse
+      if (data?.user && !data.session) {
+        toast({
+          title: 'Kayıt başarılı!',
+          description: 'Lütfen e-posta adresinizi kontrol edip onay linkine tıklayın.',
+        })
+        return
+      }
+
+      // Normal kayıt başarılı
       toast({
         title: 'Kayıt başarılı!',
         description: 'Giriş yapılıyor...',
