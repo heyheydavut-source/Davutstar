@@ -73,7 +73,7 @@ export default function PackagesPage() {
               <CardFooter>
                 <Button
                   className="w-full"
-                  onClick={() => router.push(`/app/orders/new?packageId=${pkg.id}`)}
+                  onClick={() => router.push(`/orders/new?packageId=${pkg.id}`)}
                 >
                   Sipariş Oluştur
                 </Button>

@@ -74,7 +74,7 @@ export default function NewOrderPage() {
         description: 'Siparişiniz oluşturuldu.',
       })
 
-      router.push(`/app/orders/${data.id}`)
+      router.push(`/orders/${data.id}`)
     } catch (error) {
       toast({
         title: 'Hata',

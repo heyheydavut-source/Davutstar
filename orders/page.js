@@ -109,7 +109,7 @@ export default function OrdersPage() {
             <Card
               key={order.id}
               className="cursor-pointer hover:shadow-lg transition-shadow"
-              onClick={() => router.push(`/app/orders/${order.id}`)}
+              onClick={() => router.push(`/orders/${order.id}`)}
             >
               <CardHeader>
                 <div className="flex items-start justify-between">
